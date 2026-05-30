@@ -1,0 +1,1 @@
+eksctl create cluster --name pratik-cluster --version 1.31 --region <region code> --nodegroup-name pratik-node --node-type <instance type> --nodes 2 --nodes-min 2 --nodes-max 3 --managed
